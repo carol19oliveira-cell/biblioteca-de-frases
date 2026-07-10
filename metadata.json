@@ -1,0 +1,6 @@
+{
+  "name": "Biblioteca de Frases para Contrabaixo",
+  "description": "Uma página de vendas premium de alta conversão para baixistas profissionais e amadores exigentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
